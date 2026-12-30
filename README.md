@@ -2,13 +2,14 @@
 
 Build a clean digital menu for any restaurant — categories, prices, search and print-ready layout.
 
-> Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+> **Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
 
 ## Features
 
 - Menu items with category, price and description
 - Vegetarian / spicy tags and live search
 - Print-ready menu, saved in your browser
+- Menu pricing calculator — food cost to suggested price at your target margin
 - No server, no sign-up, no installation — open `index.html` and it works, even offline.
 - Mobile friendly. Your data stays in your own browser.
 
@@ -34,4 +35,4 @@ MIT — free to use, copy and modify. See [LICENSE](LICENSE).
 
 ---
 
-Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+**Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
